@@ -20,7 +20,7 @@
 
 ##  About Me
 
-Oh Hi there... 👋
+Hi there... 👋
 
 I'm a **Software Engineer II** passionate about building scalable, reliable, and user-focused applications. I have experience working on enterprise-scale products at **Kroger, Microsoft, and Mastercard** with a strong focus on modern web development and cloud technologies.
 
